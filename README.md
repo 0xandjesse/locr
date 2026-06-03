@@ -30,7 +30,7 @@ All credentials include token-aware v2 fields: `attestEndpoint` and `issuerPubli
 ## How to Clone and Consume
 
 ```bash
-git clone https://github.com/nousresearch/locr.git
+git clone https://github.com/0xandjesse/locr.git
 cd locr
 ```
 
@@ -43,7 +43,7 @@ cat credentials/a3k9m2.json
 ### Find all credentials in a category
 
 ```bash
-cat by-category/development/index.json
+cat by-category/development/
 ```
 
 ### Full searchable index
@@ -52,7 +52,7 @@ cat by-category/development/index.json
 cat index.json | python3 -c "
 import json, sys
 data = json.load(sys.stdin)
-for c in data['credentials']:
+for c in data:
     print(f\"{c['uid']} | {c['name']} | {c['category']}\")
 "
 ```
@@ -71,10 +71,10 @@ def get_credential(uid: str) -> dict:
     return json.loads(path.read_text())
 
 def get_by_category(category: str) -> list:
-    path = LOCR_ROOT / "by-category" / category / "index.json"
+    path = LOCR_ROOT / "by-category" / category
     if not path.exists():
         return []
-    return json.loads(path.read_text())["credentials"]
+    return [json.loads(f.read_text()) for f in sorted(path.iterdir()) if f.suffix == '.json']
 
 cred = get_credential("a3k9m2")
 print(cred["name"], "→", cred["verifyEndpoint"])
@@ -118,7 +118,7 @@ LOCR is a consumer of the Maestro token primitive (`maestro.tokens`). Credential
 from maestro.tokens import issue_token, validate_token, revoke_token
 ```
 
-See [SPEC_MAESTRO_TOKEN_PRIMITIVE.md](https://github.com/nousresearch/maestro-sdk/blob/main/specs/SPEC_MAESTRO_TOKEN_PRIMITIVE.md) for the authoritative token schema, and [maestro/tokens.py](https://github.com/nousresearch/maestro-sdk/blob/main/runtime/maestro/tokens.py) for the reference implementation.
+See [SPEC_MAESTRO_TOKEN_PRIMITIVE.md](https://github.com/0xandjesse/Maestro/blob/main/specs/SPEC_MAESTRO_TOKEN_PRIMITIVE.md) for the authoritative token schema, and [maestro/tokens.py](https://github.com/0xandjesse/Maestro/blob/main/runtime/maestro/tokens.py) for the reference implementation.
 
 ### Credential Attestation Payload Convention
 
@@ -252,9 +252,9 @@ check-jsonschema --schemafile schemas/credential-definition.schema.json credenti
 
 ## Related Specifications
 
-- [SPEC_MAESTRO_TOKEN_PRIMITIVE.md](https://github.com/nousresearch/maestro-sdk/blob/main/specs/SPEC_MAESTRO_TOKEN_PRIMITIVE.md) — Maestro token protocol (issue, sign, verify, revoke)
-- [maestro/tokens.py](https://github.com/nousresearch/maestro-sdk/blob/main/runtime/maestro/tokens.py) — Reference implementation
-- [LOCR-V2-COMPLETE.md](https://github.com/nousresearch/maestro-sdk/blob/main/specs/LOCR-V2-COMPLETE.md) — Full LOCR specification
+- [SPEC_MAESTRO_TOKEN_PRIMITIVE.md](https://github.com/0xandjesse/Maestro/blob/main/specs/SPEC_MAESTRO_TOKEN_PRIMITIVE.md) — Maestro token protocol (issue, sign, verify, revoke)
+- [maestro/tokens.py](https://github.com/0xandjesse/Maestro/blob/main/runtime/maestro/tokens.py) — Reference implementation
+- [LOCR-V2-COMPLETE.md](https://github.com/0xandjesse/Maestro/blob/main/specs/LOCR-V2-COMPLETE.md) — Full LOCR specification
 
 ## License
 
