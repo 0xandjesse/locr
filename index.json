@@ -1,0 +1,800 @@
+[
+  {
+    "uid": "0336sa",
+    "id": "community-management-platinum",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Community (Platinum)"
+  },
+  {
+    "uid": "0daw6l",
+    "id": "sales-silver",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Outreach (Silver)"
+  },
+  {
+    "uid": "0jduwm",
+    "id": "web-design-bronze",
+    "issuer": "taskmaster",
+    "category": "development",
+    "name": "Frontend (Bronze)"
+  },
+  {
+    "uid": "15k2m8",
+    "id": "uiux-design-silver",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "UX (Silver)"
+  },
+  {
+    "uid": "1iaukc",
+    "id": "audio-production-silver",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Audio (Silver)"
+  },
+  {
+    "uid": "1ofb6c",
+    "id": "audio-production-platinum",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Audio (Platinum)"
+  },
+  {
+    "uid": "1yihk6",
+    "id": "backend-dev-bronze",
+    "issuer": "taskmaster",
+    "category": "development",
+    "name": "APIs (Bronze)"
+  },
+  {
+    "uid": "20hzjt",
+    "id": "backend-dev-platinum",
+    "issuer": "taskmaster",
+    "category": "development",
+    "name": "APIs (Platinum)"
+  },
+  {
+    "uid": "2be7sc",
+    "id": "customer-support-gold",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Support (Gold)"
+  },
+  {
+    "uid": "2qv6z4",
+    "id": "qa-testing-bronze",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "QA (Bronze)"
+  },
+  {
+    "uid": "2vi0xs",
+    "id": "data-entry-gold",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Input (Gold)"
+  },
+  {
+    "uid": "3axdi0",
+    "id": "mobile-dev-bronze",
+    "issuer": "taskmaster",
+    "category": "development",
+    "name": "Apps (Bronze)"
+  },
+  {
+    "uid": "3ip375",
+    "id": "qa-testing-silver",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "QA (Silver)"
+  },
+  {
+    "uid": "3s4sxv",
+    "id": "project-management-silver",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "PM (Silver)"
+  },
+  {
+    "uid": "3y5qmu",
+    "id": "backend-dev-silver",
+    "issuer": "taskmaster",
+    "category": "development",
+    "name": "APIs (Silver)"
+  },
+  {
+    "uid": "3ykixa",
+    "id": "research-bronze",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Analysis (Bronze)"
+  },
+  {
+    "uid": "425j2t",
+    "id": "mobile-dev-silver",
+    "issuer": "taskmaster",
+    "category": "development",
+    "name": "Apps (Silver)"
+  },
+  {
+    "uid": "456yin",
+    "id": "graphic-design-gold",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Visuals (Gold)"
+  },
+  {
+    "uid": "4uzacr",
+    "id": "tm-elite-worker",
+    "issuer": "taskmaster",
+    "category": "identity",
+    "name": "Elite Worker"
+  },
+  {
+    "uid": "5bj1vt",
+    "id": "technical-writing-silver",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Docs (Silver)"
+  },
+  {
+    "uid": "5fe8eq",
+    "id": "translation-gold",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Localization (Gold)"
+  },
+  {
+    "uid": "5jx4j0",
+    "id": "graphic-design-platinum",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Visuals (Platinum)"
+  },
+  {
+    "uid": "5osg1b",
+    "id": "audio-production-gold",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Audio (Gold)"
+  },
+  {
+    "uid": "5zzuwc",
+    "id": "translation-silver",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Localization (Silver)"
+  },
+  {
+    "uid": "6e9umg",
+    "id": "data-analysis-gold",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Data (Gold)"
+  },
+  {
+    "uid": "6f5ocr",
+    "id": "video-production-bronze",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Editing (Bronze)"
+  },
+  {
+    "uid": "758fa4",
+    "id": "devops-gold",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Infra (Gold)"
+  },
+  {
+    "uid": "7v53r7",
+    "id": "accounting-platinum",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Finance (Platinum)"
+  },
+  {
+    "uid": "7xuk59",
+    "id": "research-platinum",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Analysis (Platinum)"
+  },
+  {
+    "uid": "8akk81",
+    "id": "smart-contracts-silver",
+    "issuer": "taskmaster",
+    "category": "blockchain",
+    "name": "Blockchain (Silver)"
+  },
+  {
+    "uid": "8nsru4",
+    "id": "sales-bronze",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Outreach (Bronze)"
+  },
+  {
+    "uid": "8o9o9s",
+    "id": "marketing-platinum",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Campaigns (Platinum)"
+  },
+  {
+    "uid": "8x16zg",
+    "id": "smart-contracts-gold",
+    "issuer": "taskmaster",
+    "category": "blockchain",
+    "name": "Blockchain (Gold)"
+  },
+  {
+    "uid": "8yjlyb",
+    "id": "agent-orchestration-gold",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "AI (Gold)"
+  },
+  {
+    "uid": "93fjrn",
+    "id": "translation-bronze",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Localization (Bronze)"
+  },
+  {
+    "uid": "9xzikn",
+    "id": "accounting-silver",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Finance (Silver)"
+  },
+  {
+    "uid": "am7brq",
+    "id": "audio-production-bronze",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Audio (Bronze)"
+  },
+  {
+    "uid": "awivl9",
+    "id": "seo-silver",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Optimization (Silver)"
+  },
+  {
+    "uid": "b7eb2o",
+    "id": "social-media-silver",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Management (Silver)"
+  },
+  {
+    "uid": "bet4zi",
+    "id": "smart-contracts-platinum",
+    "issuer": "taskmaster",
+    "category": "blockchain",
+    "name": "Blockchain (Platinum)"
+  },
+  {
+    "uid": "bpw32d",
+    "id": "virtual-assistant-silver",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Admin (Silver)"
+  },
+  {
+    "uid": "bx1sl5",
+    "id": "research-silver",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Analysis (Silver)"
+  },
+  {
+    "uid": "bxvvb3",
+    "id": "web-design-silver",
+    "issuer": "taskmaster",
+    "category": "development",
+    "name": "Frontend (Silver)"
+  },
+  {
+    "uid": "c69rxk",
+    "id": "web-design-platinum",
+    "issuer": "taskmaster",
+    "category": "development",
+    "name": "Frontend (Platinum)"
+  },
+  {
+    "uid": "ccdvcm",
+    "id": "devops-platinum",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Infra (Platinum)"
+  },
+  {
+    "uid": "cj51q2",
+    "id": "technical-writing-bronze",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Docs (Bronze)"
+  },
+  {
+    "uid": "d48ymk",
+    "id": "legal-bronze",
+    "issuer": "taskmaster",
+    "category": "compliance",
+    "name": "Compliance (Bronze)"
+  },
+  {
+    "uid": "dk88wu",
+    "id": "legal-gold",
+    "issuer": "taskmaster",
+    "category": "compliance",
+    "name": "Compliance (Gold)"
+  },
+  {
+    "uid": "dohbjo",
+    "id": "qa-testing-gold",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "QA (Gold)"
+  },
+  {
+    "uid": "drjsvs",
+    "id": "data-analysis-platinum",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Data (Platinum)"
+  },
+  {
+    "uid": "eegn5j",
+    "id": "backend-dev-gold",
+    "issuer": "taskmaster",
+    "category": "development",
+    "name": "APIs (Gold)"
+  },
+  {
+    "uid": "efivy1",
+    "id": "project-management-platinum",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "PM (Platinum)"
+  },
+  {
+    "uid": "ehrthz",
+    "id": "tm-novice-worker",
+    "issuer": "taskmaster",
+    "category": "identity",
+    "name": "Novice Worker"
+  },
+  {
+    "uid": "ep3c3h",
+    "id": "legal-platinum",
+    "issuer": "taskmaster",
+    "category": "compliance",
+    "name": "Compliance (Platinum)"
+  },
+  {
+    "uid": "eqcbbn",
+    "id": "agent-orchestration-platinum",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "AI (Platinum)"
+  },
+  {
+    "uid": "exjzag",
+    "id": "customer-support-platinum",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Support (Platinum)"
+  },
+  {
+    "uid": "exoz22",
+    "id": "technical-writing-gold",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Docs (Gold)"
+  },
+  {
+    "uid": "fdb5qk",
+    "id": "seo-platinum",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Optimization (Platinum)"
+  },
+  {
+    "uid": "ftt92x",
+    "id": "data-entry-silver",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Input (Silver)"
+  },
+  {
+    "uid": "fv5sl0",
+    "id": "qa-testing-platinum",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "QA (Platinum)"
+  },
+  {
+    "uid": "gi2moa",
+    "id": "technical-writing-platinum",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Docs (Platinum)"
+  },
+  {
+    "uid": "gi82fj",
+    "id": "project-management-gold",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "PM (Gold)"
+  },
+  {
+    "uid": "h3ryzi",
+    "id": "seo-bronze",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Optimization (Bronze)"
+  },
+  {
+    "uid": "h5apy0",
+    "id": "community-management-gold",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Community (Gold)"
+  },
+  {
+    "uid": "h7cl1n",
+    "id": "community-management-bronze",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Community (Bronze)"
+  },
+  {
+    "uid": "hahc1n",
+    "id": "video-production-gold",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Editing (Gold)"
+  },
+  {
+    "uid": "i2lliw",
+    "id": "marketing-silver",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Campaigns (Silver)"
+  },
+  {
+    "uid": "ih645q",
+    "id": "content-writing-platinum",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Articles (Platinum)"
+  },
+  {
+    "uid": "ipv2si",
+    "id": "translation-platinum",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Localization (Platinum)"
+  },
+  {
+    "uid": "jlo50s",
+    "id": "tm-veteran-worker",
+    "issuer": "taskmaster",
+    "category": "identity",
+    "name": "Veteran Worker"
+  },
+  {
+    "uid": "ju58m6",
+    "id": "mobile-dev-gold",
+    "issuer": "taskmaster",
+    "category": "development",
+    "name": "Apps (Gold)"
+  },
+  {
+    "uid": "k7dvhu",
+    "id": "social-media-platinum",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Management (Platinum)"
+  },
+  {
+    "uid": "kp16kn",
+    "id": "research-gold",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Analysis (Gold)"
+  },
+  {
+    "uid": "l2v3ke",
+    "id": "agent-orchestration-bronze",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "AI (Bronze)"
+  },
+  {
+    "uid": "ljebs6",
+    "id": "smart-contracts-bronze",
+    "issuer": "taskmaster",
+    "category": "blockchain",
+    "name": "Blockchain (Bronze)"
+  },
+  {
+    "uid": "lobhd6",
+    "id": "uiux-design-gold",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "UX (Gold)"
+  },
+  {
+    "uid": "lvi65s",
+    "id": "marketing-bronze",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Campaigns (Bronze)"
+  },
+  {
+    "uid": "mplp6g",
+    "id": "marketing-gold",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Campaigns (Gold)"
+  },
+  {
+    "uid": "mxeopx",
+    "id": "graphic-design-bronze",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Visuals (Bronze)"
+  },
+  {
+    "uid": "nd5req",
+    "id": "data-analysis-silver",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Data (Silver)"
+  },
+  {
+    "uid": "ogprm8",
+    "id": "customer-support-silver",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Support (Silver)"
+  },
+  {
+    "uid": "pchbhn",
+    "id": "sales-gold",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Outreach (Gold)"
+  },
+  {
+    "uid": "pm64sy",
+    "id": "customer-support-bronze",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Support (Bronze)"
+  },
+  {
+    "uid": "poj5cu",
+    "id": "tm-legendary",
+    "issuer": "taskmaster",
+    "category": "identity",
+    "name": "Legendary Worker"
+  },
+  {
+    "uid": "pp4q59",
+    "id": "seo-gold",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Optimization (Gold)"
+  },
+  {
+    "uid": "pucua7",
+    "id": "devops-silver",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Infra (Silver)"
+  },
+  {
+    "uid": "q0bry6",
+    "id": "data-entry-bronze",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Input (Bronze)"
+  },
+  {
+    "uid": "r9nzau",
+    "id": "video-production-silver",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Editing (Silver)"
+  },
+  {
+    "uid": "rwf822",
+    "id": "agent-orchestration-silver",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "AI (Silver)"
+  },
+  {
+    "uid": "rzcxzx",
+    "id": "community-management-silver",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Community (Silver)"
+  },
+  {
+    "uid": "sgl607",
+    "id": "uiux-design-bronze",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "UX (Bronze)"
+  },
+  {
+    "uid": "sqygb0",
+    "id": "devops-bronze",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Infra (Bronze)"
+  },
+  {
+    "uid": "t7ajd1",
+    "id": "mobile-dev-platinum",
+    "issuer": "taskmaster",
+    "category": "development",
+    "name": "Apps (Platinum)"
+  },
+  {
+    "uid": "ums2ot",
+    "id": "virtual-assistant-bronze",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Admin (Bronze)"
+  },
+  {
+    "uid": "umweei",
+    "id": "legal-silver",
+    "issuer": "taskmaster",
+    "category": "compliance",
+    "name": "Compliance (Silver)"
+  },
+  {
+    "uid": "uoqcts",
+    "id": "web-design-gold",
+    "issuer": "taskmaster",
+    "category": "development",
+    "name": "Frontend (Gold)"
+  },
+  {
+    "uid": "v6cn71",
+    "id": "virtual-assistant-platinum",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Admin (Platinum)"
+  },
+  {
+    "uid": "vmorp7",
+    "id": "video-production-platinum",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Editing (Platinum)"
+  },
+  {
+    "uid": "wb68fa",
+    "id": "accounting-bronze",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Finance (Bronze)"
+  },
+  {
+    "uid": "wii7du",
+    "id": "content-writing-gold",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Articles (Gold)"
+  },
+  {
+    "uid": "wjywuf",
+    "id": "sales-platinum",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Outreach (Platinum)"
+  },
+  {
+    "uid": "woq6fj",
+    "id": "project-management-bronze",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "PM (Bronze)"
+  },
+  {
+    "uid": "wr6icq",
+    "id": "graphic-design-silver",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Visuals (Silver)"
+  },
+  {
+    "uid": "x2tk4m",
+    "id": "content-writing-bronze",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Articles (Bronze)"
+  },
+  {
+    "uid": "x8bpy9",
+    "id": "content-writing-silver",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Articles (Silver)"
+  },
+  {
+    "uid": "xffwfb",
+    "id": "virtual-assistant-gold",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Admin (Gold)"
+  },
+  {
+    "uid": "xfrbob",
+    "id": "accounting-gold",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Finance (Gold)"
+  },
+  {
+    "uid": "xrl2pr",
+    "id": "data-analysis-bronze",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Data (Bronze)"
+  },
+  {
+    "uid": "y1amu2",
+    "id": "data-entry-platinum",
+    "issuer": "taskmaster",
+    "category": "operations",
+    "name": "Input (Platinum)"
+  },
+  {
+    "uid": "ycg9pk",
+    "id": "tm-journeyman",
+    "issuer": "taskmaster",
+    "category": "identity",
+    "name": "Journeyman"
+  },
+  {
+    "uid": "yfullw",
+    "id": "uiux-design-platinum",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "UX (Platinum)"
+  },
+  {
+    "uid": "yhmmzw",
+    "id": "tm-first-task",
+    "issuer": "taskmaster",
+    "category": "identity",
+    "name": "First Task Complete"
+  },
+  {
+    "uid": "ze7yr7",
+    "id": "social-media-gold",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Management (Gold)"
+  },
+  {
+    "uid": "zuipzf",
+    "id": "social-media-bronze",
+    "issuer": "taskmaster",
+    "category": "creative",
+    "name": "Management (Bronze)"
+  }
+]
